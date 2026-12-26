@@ -1,0 +1,7 @@
+error: RPN: this operator needs two values on the stack
+ --> tests/ui/fail_too_few.rs:5:13
+  |
+5 |     let _ = rpn!(1 +);
+  |             ^^^^^^^^^
+  |
+  = note: this error originates in the macro `$crate::rpn` which comes from the expansion of the macro `rpn` (in Nightly builds, run with -Z macro-backtrace for more info)

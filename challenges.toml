@@ -1,0 +1,40 @@
+# Single source of truth for the challenge catalog.
+# Scripts and CI read this; nothing else lists challenges.
+# level: one of warm, easy, medium, hard, extreme
+# languages: subset of ["lean", "rust"]
+
+[[challenge]]
+id = 1
+slug = "hello"
+level = "warm"
+title = "hello!"
+languages = ["lean", "rust"]
+tags = ["basics"]
+summary = "`hello!` expands to \"Hello, world!\""
+
+[[challenge]]
+id = 2
+slug = "identity"
+level = "warm"
+title = "id!"
+languages = ["lean", "rust"]
+tags = ["basics"]
+summary = "`id! e` expands to `e`"
+
+[[challenge]]
+id = 3
+slug = "twice"
+level = "warm"
+title = "twice!"
+languages = ["lean", "rust"]
+tags = ["basics"]
+summary = "`twice! e` expands to `e + e`"
+
+[[challenge]]
+id = 13
+slug = "rpn"
+level = "medium"
+title = "rpn!"
+languages = ["lean", "rust"]
+tags = ["syntax-category", "errors"]
+summary = "The RPN calculator, with errors at the bad token"

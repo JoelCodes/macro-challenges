@@ -1,0 +1,15 @@
+# Rust
+/rust/target/
+rust/**/Cargo.lock
+
+# Lean
+lean/.lake/
+lean/**/.lake/
+**/build/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store

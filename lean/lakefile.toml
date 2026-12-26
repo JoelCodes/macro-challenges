@@ -1,0 +1,5 @@
+# Minimal Lake package so `lake env lean <challenge>` resolves core Lean.
+# Challenges are standalone files run with `lake env lean`; there are no
+# library targets and no dependencies (core Lean only).
+name = "macro_challenges"
+defaultTargets = []

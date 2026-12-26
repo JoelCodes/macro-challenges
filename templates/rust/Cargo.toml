@@ -1,0 +1,12 @@
+[package]
+name = "@CRATE@"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# For procedural-macro challenges, uncomment:
+# [lib]
+# proc-macro = true
+
+[dev-dependencies]
+trybuild = "1"

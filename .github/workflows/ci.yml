@@ -1,0 +1,35 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install elan (Lean toolchain manager)
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
+          sh elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Warm toolchains (installs pinned Lean + Rust)
+        run: |
+          (cd lean && lake env lean --version)
+          (cd rust && cargo --version)
+
+      - name: Validate catalog and README freshness
+        run: python scripts/gen_readme.py --check
+
+      - name: Protected test regions unchanged
+        run: python scripts/verify_tests_unchanged.py
+
+      - name: Reference solutions pass, stubs fail
+        run: python scripts/check_all.py
