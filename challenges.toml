@@ -130,6 +130,69 @@ tags = ["syntax-category"]
 summary = "List comprehension with a generator and guards"
 
 [[challenge]]
+id = 15
+slug = "cond"
+level = "medium"
+title = "cond!"
+languages = ["lean", "rust"]
+tags = ["recursion"]
+summary = "Multi-way conditional with a required default"
+
+[[challenge]]
+id = 16
+slug = "count-args"
+level = "medium"
+title = "count!"
+languages = ["lean", "rust"]
+tags = ["recursion"]
+summary = "`count!(a, b, c)` expands to `3`"
+
+[[challenge]]
+id = 17
+slug = "enum-strings"
+level = "medium"
+title = "enum!"
+languages = ["lean", "rust"]
+tags = ["commands", "repetition"]
+summary = "Enum plus a to-string function from a list of names"
+
+[[challenge]]
+id = 18
+slug = "calc"
+level = "medium"
+title = "arith!"
+languages = ["lean"]
+tags = ["precedence", "syntax-category"]
+summary = "Arithmetic syntax using precedence levels"
+
+[[challenge]]
+id = 19
+slug = "repeat-times"
+level = "medium"
+title = "repeat ... times"
+languages = ["lean"]
+tags = ["do-notation"]
+summary = "`repeat 3 times do ...` inside do-notation"
+
+[[challenge]]
+id = 20
+slug = "tactic-macro"
+level = "medium"
+title = "try_all"
+languages = ["lean"]
+tags = ["tactics"]
+summary = "A tactic that tries several tactics in order"
+
+[[challenge]]
+id = 21
+slug = "tuple-impls"
+level = "medium"
+title = "impl_tuple_len!"
+languages = ["rust"]
+tags = ["items", "repetition"]
+summary = "Implement a trait for tuples of size 1 to 6"
+
+[[challenge]]
 id = 35
 slug = "max-variadic"
 level = "medium"

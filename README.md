@@ -42,20 +42,29 @@ with `python scripts/check.py <lean|rust> <id>`.
 | 0012 | map! — `map!{ "a" => 1, "b" => 2 }` builds a map | [Lean](lean/0012-medium-map-literal/README.md) · [Rust](rust/0012-medium-map-literal/README.md) | repetition |
 | 0013 | rpn! — The RPN calculator, with errors at the bad token | [Lean](lean/0013-medium-rpn/README.md) · [Rust](rust/0013-medium-rpn/README.md) | syntax-category, errors |
 | 0014 | comprehension — List comprehension with a generator and guards | [Lean](lean/0014-medium-comprehension/README.md) · [Rust](rust/0014-medium-comprehension/README.md) | syntax-category |
+| 0015 | cond! — Multi-way conditional with a required default | [Lean](lean/0015-medium-cond/README.md) · [Rust](rust/0015-medium-cond/README.md) | recursion |
+| 0016 | count! — `count!(a, b, c)` expands to `3` | [Lean](lean/0016-medium-count-args/README.md) · [Rust](rust/0016-medium-count-args/README.md) | recursion |
+| 0017 | enum! — Enum plus a to-string function from a list of names | [Lean](lean/0017-medium-enum-strings/README.md) · [Rust](rust/0017-medium-enum-strings/README.md) | commands, repetition |
+| 0018 | arith! — Arithmetic syntax using precedence levels | [Lean](lean/0018-medium-calc/README.md) | precedence, syntax-category |
+| 0019 | repeat ... times — `repeat 3 times do ...` inside do-notation | [Lean](lean/0019-medium-repeat-times/README.md) | do-notation |
+| 0020 | try_all — A tactic that tries several tactics in order | [Lean](lean/0020-medium-tactic-macro/README.md) | tactics |
+| 0021 | impl_tuple_len! — Implement a trait for tuples of size 1 to 6 | [Rust](rust/0021-medium-tuple-impls/README.md) | items, repetition |
 | 0035 | max! — n-ary `max!(a, b, c, ...)` by recursion (generalizes 0007) | [Lean](lean/0035-medium-max-variadic/README.md) · [Rust](rust/0035-medium-max-variadic/README.md) | repetition, recursion |
 
 ### By tag
 
 - **basics**: 0001, 0002, 0003
-- **commands**: 0009
+- **commands**: 0009, 0017
+- **do-notation**: 0019
 - **errors**: 0013
 - **hygiene**: 0006
-- **items**: 0009
+- **items**: 0009, 0021
 - **patterns**: 0004, 0005, 0007
-- **precedence**: 0010
-- **recursion**: 0011, 0035
-- **repetition**: 0011, 0012, 0035
+- **precedence**: 0010, 0018
+- **recursion**: 0011, 0015, 0016, 0035
+- **repetition**: 0011, 0012, 0017, 0021, 0035
 - **stringify**: 0008
-- **syntax-category**: 0013, 0014
+- **syntax-category**: 0013, 0014, 0018
+- **tactics**: 0020
 
 <!-- generated:end -->
