@@ -32,6 +32,7 @@ with `python scripts/check.py <lean|rust> <id>`.
 | 0007 | max! — `max!(a)` and `max!(a, b)` as two rules | [Lean](lean/0007-easy-max/README.md) · [Rust](rust/0007-easy-max/README.md) | patterns |
 | 0008 | newtype — `newtype Meters := Float` generates a wrapper type | [Lean](lean/0008-easy-newtype/README.md) · [Rust](rust/0008-easy-newtype/README.md) | commands, items |
 | 0009 | +++ — Define `+++` with precedence and associativity | [Lean](lean/0009-easy-infix-op/README.md) | precedence |
+| 0010 | review — Capstone: redo the easy macros with syntax + macro_rules instead of macro | [Lean](lean/0010-easy-review-macro-rules/README.md) | patterns, commands |
 
 ### Medium
 
@@ -54,12 +55,12 @@ with `python scripts/check.py <lean|rust> <id>`.
 ### By tag
 
 - **basics**: 0001, 0002, 0003
-- **commands**: 0008, 0017
+- **commands**: 0008, 0010, 0017
 - **do-notation**: 0019
 - **errors**: 0013
 - **hygiene**: 0006
 - **items**: 0008, 0021
-- **patterns**: 0004, 0005, 0007
+- **patterns**: 0004, 0005, 0007, 0010
 - **precedence**: 0009, 0018
 - **recursion**: 0011, 0015, 0016, 0035
 - **repetition**: 0011, 0012, 0017, 0021, 0035

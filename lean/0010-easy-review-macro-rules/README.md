@@ -1,0 +1,13 @@
+# 0010 · review · Easy
+
+Capstone: redo the easy macros with syntax + macro_rules instead of macro
+
+See `Challenge.lean` / the crate's `tests/` for the exact tests this challenge must pass.
+
+<!-- generated:start -->
+[**Take the challenge**](https://live.lean-lang.org/#codez=LTAEGEAsEMBtYKYDsDmDQAYMEYMC5QAnBANwEsEB3UQFAJQBnATyQBdoAPUAalAFtoAxoQD2AfUIBXRPQBQICNAAO9FsKToAZsMKgWkdAmhNdFQgDpQATWETQlES3R6E9dJTJ7d%2B0AAN%2BQ4R9QAGsERkptABMAblAkYUo5MGJI4S8EXnTdCOAVBEU7aEYLABVvHyZWDiDIhAFYaEJoFjI1elBG9BQyEmRQACMEWATaUEYbQiTQACthftAydtUGCUVFWEYsv0ERcSkXHzMkqe2A0AAiLWFz0AJHQkyAXgA%2BUAQgxbf2QRYNlZRGqAtDpoL5Kmx2DU6g0mi01KB1hJ2tApmoEMBGplTrtJNJDqAAMrrDwtVDpTKIFjtNG%2Bfw4%2Fb0IL9YYCYKgAAU2imrl6TVgAEpQN1enxDEgyGTluCOKBavVOpE3rBXJR9MQADQdJCKyntca2aCRRWY2TyBr3CwAOWEjl0CAewAEzQQKG0m2g2tAAmEvH42sdztdhHdD3aroWSAY%2BUazpOdLEuIOAxZwXoRxk0s45308GEAEIbnd7bwM8wIRcyJE8xc7Q88PxOEWHqWqlmWO4BAhqzd7rx6zKmyXMxd6JQlAWLuye8WLprpw8LvzC7Wh2WZecGxPzlOV4vl72W%2BWNxwtzve7Oa%2BfzkvbivD%2Bv1JQWIxFOgbpXkCwa3hHpeZwRvV9D1IhkKZ9R0ehhFgCQ4UjNUEAIbEEwZIITSFHoJRQUUPUw3Q0kMARIAYNdOGgfphF6dMAHpgGrR56Po0AShcKkCFSOIbTeSIPAGIYRj0T5YAldAGMY4AqNAhBvl4dZ0AIHNhjoi4AAkhmGTUIkIWAq0LX9CA0WAZCk6AZMQDlG1AS1mkFAhK2rThf0bPSDKM6TZPM28rJYGzsjITt7NARzuFAJyiBc4zTLkhgx0UPN2WwTUACZBV%2FdlEs1bAbOcwyIvcghN3ZABWFLQEK25stcky8r4E92QAZk1AB2ErGvKsLDJkR9n1fUAAFkEHudof1AAAxYZmkqyLb3ZfrBrMXg2USswMH5MwSDgQLQCWjA2v0wygA) — opens this file in the Lean 4 web playground.
+
+Run locally: `python scripts/check.py lean 10`
+
+_No Rust version._
+<!-- generated:end -->

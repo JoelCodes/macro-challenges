@@ -200,3 +200,12 @@ title = "check!"
 languages = ["lean", "rust"]
 tags = ["stringify"]
 summary = "`check! a == b` fails with the source text (Lean uses MacroM + reprint)"
+
+[[challenge]]
+id = 10
+slug = "review-macro-rules"
+level = "easy"
+title = "review"
+languages = ["lean"]
+tags = ["patterns", "commands"]
+summary = "Capstone: redo the easy macros with syntax + macro_rules instead of macro"
