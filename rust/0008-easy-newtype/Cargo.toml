@@ -1,5 +1,5 @@
 [package]
-name = "c0008-easy-check"
+name = "c0008-easy-newtype"
 version = "0.1.0"
 edition = "2024"
 publish = false

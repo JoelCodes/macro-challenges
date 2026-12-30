@@ -1,4 +1,4 @@
-use c0009_easy_newtype::newtype;
+use c0008_easy_newtype::newtype;
 
 newtype!(Meters = f64);
 

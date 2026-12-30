@@ -1,4 +1,4 @@
--- Challenge 0009: newtype
+-- Challenge 0008: newtype
 -- Write a *command* macro so that `newtype Meters := Float` generates a
 -- single-field wrapper structure `Meters` with field `val`.
 

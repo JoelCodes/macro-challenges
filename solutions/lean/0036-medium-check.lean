@@ -1,4 +1,4 @@
--- Challenge 0008: check!
+-- Challenge 0036: check!
 -- Write a macro so that `check! a == b` evaluates to `Except.ok ()` when the
 -- condition holds and `Except.error "check failed: <source text>"` otherwise.
 -- The point: recover the *source text* of the condition at macro-expansion

@@ -30,9 +30,8 @@ with `python scripts/check.py <lean|rust> <id>`.
 | 0005 | when_not! — Produce a value only when a condition is false | [Lean](lean/0005-easy-when-not/README.md) · [Rust](rust/0005-easy-when-not/README.md) | patterns |
 | 0006 | square! — `square! e` evaluates `e` only once | [Lean](lean/0006-easy-square-once/README.md) · [Rust](rust/0006-easy-square-once/README.md) | hygiene |
 | 0007 | max! — `max!(a)` and `max!(a, b)` as two rules | [Lean](lean/0007-easy-max/README.md) · [Rust](rust/0007-easy-max/README.md) | patterns |
-| 0008 | check! — `check! a == b` fails with the source text in the message | [Lean](lean/0008-easy-check/README.md) · [Rust](rust/0008-easy-check/README.md) | stringify |
-| 0009 | newtype — `newtype Meters := Float` generates a wrapper type | [Lean](lean/0009-easy-newtype/README.md) · [Rust](rust/0009-easy-newtype/README.md) | commands, items |
-| 0010 | +++ — Define `+++` with precedence and associativity | [Lean](lean/0010-easy-infix-op/README.md) | precedence |
+| 0008 | newtype — `newtype Meters := Float` generates a wrapper type | [Lean](lean/0008-easy-newtype/README.md) · [Rust](rust/0008-easy-newtype/README.md) | commands, items |
+| 0009 | +++ — Define `+++` with precedence and associativity | [Lean](lean/0009-easy-infix-op/README.md) | precedence |
 
 ### Medium
 
@@ -50,20 +49,21 @@ with `python scripts/check.py <lean|rust> <id>`.
 | 0020 | try_all — A tactic that tries several tactics in order | [Lean](lean/0020-medium-tactic-macro/README.md) | tactics |
 | 0021 | impl_tuple_len! — Implement a trait for tuples of size 1 to 6 | [Rust](rust/0021-medium-tuple-impls/README.md) | items, repetition |
 | 0035 | max! — n-ary `max!(a, b, c, ...)` by recursion (generalizes 0007) | [Lean](lean/0035-medium-max-variadic/README.md) · [Rust](rust/0035-medium-max-variadic/README.md) | repetition, recursion |
+| 0036 | check! — `check! a == b` fails with the source text (Lean uses MacroM + reprint) | [Lean](lean/0036-medium-check/README.md) · [Rust](rust/0036-medium-check/README.md) | stringify |
 
 ### By tag
 
 - **basics**: 0001, 0002, 0003
-- **commands**: 0009, 0017
+- **commands**: 0008, 0017
 - **do-notation**: 0019
 - **errors**: 0013
 - **hygiene**: 0006
-- **items**: 0009, 0021
+- **items**: 0008, 0021
 - **patterns**: 0004, 0005, 0007
-- **precedence**: 0010, 0018
+- **precedence**: 0009, 0018
 - **recursion**: 0011, 0015, 0016, 0035
 - **repetition**: 0011, 0012, 0017, 0021, 0035
-- **stringify**: 0008
+- **stringify**: 0036
 - **syntax-category**: 0013, 0014, 0018
 - **tactics**: 0020
 

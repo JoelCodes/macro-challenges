@@ -1,9 +1,9 @@
--- Challenge 0010: +++
+-- Challenge 0009: +++
 -- Define an infix operator `+++` on `Int` meaning subtraction (`a +++ b = a - b`).
 -- Subtraction is non-associative, so the tests pin down BOTH its associativity
 -- (left) and its precedence (looser than `*`, same as `+`/`-`, i.e. 65).
 
--- your solution here
+infixl:65 " +++ " => fun (a b : Int) => a - b
 
 /-! ===== Tests: do not edit below this line ===== -/
 

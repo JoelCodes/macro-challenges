@@ -68,15 +68,6 @@ summary = "`max!(a)` and `max!(a, b)` as two rules"
 
 [[challenge]]
 id = 8
-slug = "check"
-level = "easy"
-title = "check!"
-languages = ["lean", "rust"]
-tags = ["stringify"]
-summary = "`check! a == b` fails with the source text in the message"
-
-[[challenge]]
-id = 9
 slug = "newtype"
 level = "easy"
 title = "newtype"
@@ -85,7 +76,7 @@ tags = ["commands", "items"]
 summary = "`newtype Meters := Float` generates a wrapper type"
 
 [[challenge]]
-id = 10
+id = 9
 slug = "infix-op"
 level = "easy"
 title = "+++"
@@ -200,3 +191,12 @@ title = "max!"
 languages = ["lean", "rust"]
 tags = ["repetition", "recursion"]
 summary = "n-ary `max!(a, b, c, ...)` by recursion (generalizes 0007)"
+
+[[challenge]]
+id = 36
+slug = "check"
+level = "medium"
+title = "check!"
+languages = ["lean", "rust"]
+tags = ["stringify"]
+summary = "`check! a == b` fails with the source text (Lean uses MacroM + reprint)"

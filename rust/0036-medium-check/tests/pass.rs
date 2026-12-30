@@ -1,4 +1,4 @@
-use c0008_easy_check::check;
+use c0036_medium_check::check;
 
 #[test]
 fn holds() {
