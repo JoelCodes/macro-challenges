@@ -22,16 +22,40 @@ with `python scripts/check.py <lean|rust> <id>`.
 | 0002 | id! — `id! e` expands to `e` | [Lean](lean/0002-warm-identity/README.md) · [Rust](rust/0002-warm-identity/README.md) | basics |
 | 0003 | twice! — `twice! e` expands to `e + e` | [Lean](lean/0003-warm-twice/README.md) · [Rust](rust/0003-warm-twice/README.md) | basics |
 
+### Easy
+
+| # | Challenge | Languages | Tags |
+| --- | --- | --- | --- |
+| 0004 | swap! — `swap!(a, b)` expands to `(b, a)` | [Lean](lean/0004-easy-swap/README.md) · [Rust](rust/0004-easy-swap/README.md) | patterns |
+| 0005 | when_not! — Produce a value only when a condition is false | [Lean](lean/0005-easy-when-not/README.md) · [Rust](rust/0005-easy-when-not/README.md) | patterns |
+| 0006 | square! — `square! e` evaluates `e` only once | [Lean](lean/0006-easy-square-once/README.md) · [Rust](rust/0006-easy-square-once/README.md) | hygiene |
+| 0007 | max! — `max!(a)` and `max!(a, b)` as two rules | [Lean](lean/0007-easy-max/README.md) · [Rust](rust/0007-easy-max/README.md) | patterns |
+| 0008 | check! — `check! a == b` fails with the source text in the message | [Lean](lean/0008-easy-check/README.md) · [Rust](rust/0008-easy-check/README.md) | stringify |
+| 0009 | newtype — `newtype Meters := Float` generates a wrapper type | [Lean](lean/0009-easy-newtype/README.md) · [Rust](rust/0009-easy-newtype/README.md) | commands, items |
+| 0010 | +++ — Define `+++` with precedence and associativity | [Lean](lean/0010-easy-infix-op/README.md) | precedence |
+
 ### Medium
 
 | # | Challenge | Languages | Tags |
 | --- | --- | --- | --- |
+| 0011 | sum! — `sum! [1, 2, 3]` expands to `1 + 2 + 3` | [Lean](lean/0011-medium-sum/README.md) · [Rust](rust/0011-medium-sum/README.md) | repetition, recursion |
+| 0012 | map! — `map!{ "a" => 1, "b" => 2 }` builds a map | [Lean](lean/0012-medium-map-literal/README.md) · [Rust](rust/0012-medium-map-literal/README.md) | repetition |
 | 0013 | rpn! — The RPN calculator, with errors at the bad token | [Lean](lean/0013-medium-rpn/README.md) · [Rust](rust/0013-medium-rpn/README.md) | syntax-category, errors |
+| 0014 | comprehension — List comprehension with a generator and guards | [Lean](lean/0014-medium-comprehension/README.md) · [Rust](rust/0014-medium-comprehension/README.md) | syntax-category |
+| 0035 | max! — n-ary `max!(a, b, c, ...)` by recursion (generalizes 0007) | [Lean](lean/0035-medium-max-variadic/README.md) · [Rust](rust/0035-medium-max-variadic/README.md) | repetition, recursion |
 
 ### By tag
 
 - **basics**: 0001, 0002, 0003
+- **commands**: 0009
 - **errors**: 0013
-- **syntax-category**: 0013
+- **hygiene**: 0006
+- **items**: 0009
+- **patterns**: 0004, 0005, 0007
+- **precedence**: 0010
+- **recursion**: 0011, 0035
+- **repetition**: 0011, 0012, 0035
+- **stringify**: 0008
+- **syntax-category**: 0013, 0014
 
 <!-- generated:end -->

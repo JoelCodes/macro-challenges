@@ -31,6 +31,87 @@ tags = ["basics"]
 summary = "`twice! e` expands to `e + e`"
 
 [[challenge]]
+id = 4
+slug = "swap"
+level = "easy"
+title = "swap!"
+languages = ["lean", "rust"]
+tags = ["patterns"]
+summary = "`swap!(a, b)` expands to `(b, a)`"
+
+[[challenge]]
+id = 5
+slug = "when-not"
+level = "easy"
+title = "when_not!"
+languages = ["lean", "rust"]
+tags = ["patterns"]
+summary = "Produce a value only when a condition is false"
+
+[[challenge]]
+id = 6
+slug = "square-once"
+level = "easy"
+title = "square!"
+languages = ["lean", "rust"]
+tags = ["hygiene"]
+summary = "`square! e` evaluates `e` only once"
+
+[[challenge]]
+id = 7
+slug = "max"
+level = "easy"
+title = "max!"
+languages = ["lean", "rust"]
+tags = ["patterns"]
+summary = "`max!(a)` and `max!(a, b)` as two rules"
+
+[[challenge]]
+id = 8
+slug = "check"
+level = "easy"
+title = "check!"
+languages = ["lean", "rust"]
+tags = ["stringify"]
+summary = "`check! a == b` fails with the source text in the message"
+
+[[challenge]]
+id = 9
+slug = "newtype"
+level = "easy"
+title = "newtype"
+languages = ["lean", "rust"]
+tags = ["commands", "items"]
+summary = "`newtype Meters := Float` generates a wrapper type"
+
+[[challenge]]
+id = 10
+slug = "infix-op"
+level = "easy"
+title = "+++"
+languages = ["lean"]
+tags = ["precedence"]
+summary = "Define `+++` with precedence and associativity"
+
+[[challenge]]
+id = 11
+slug = "sum"
+level = "medium"
+title = "sum!"
+languages = ["lean", "rust"]
+tags = ["repetition", "recursion"]
+summary = "`sum! [1, 2, 3]` expands to `1 + 2 + 3`"
+
+[[challenge]]
+id = 12
+slug = "map-literal"
+level = "medium"
+title = "map!"
+languages = ["lean", "rust"]
+tags = ["repetition"]
+summary = "`map!{ \"a\" => 1, \"b\" => 2 }` builds a map"
+
+[[challenge]]
 id = 13
 slug = "rpn"
 level = "medium"
@@ -38,3 +119,21 @@ title = "rpn!"
 languages = ["lean", "rust"]
 tags = ["syntax-category", "errors"]
 summary = "The RPN calculator, with errors at the bad token"
+
+[[challenge]]
+id = 14
+slug = "comprehension"
+level = "medium"
+title = "comprehension"
+languages = ["lean", "rust"]
+tags = ["syntax-category"]
+summary = "List comprehension with a generator and guards"
+
+[[challenge]]
+id = 35
+slug = "max-variadic"
+level = "medium"
+title = "max!"
+languages = ["lean", "rust"]
+tags = ["repetition", "recursion"]
+summary = "n-ary `max!(a, b, c, ...)` by recursion (generalizes 0007)"

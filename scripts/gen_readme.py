@@ -15,7 +15,11 @@ PROJECT.md §8, §10.
 import argparse
 import sys
 import tomllib
+import urllib.parse
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from lzstring import compress_to_base64
 
 ROOT = Path(__file__).resolve().parent.parent
 START = "<!-- generated:start -->"
@@ -109,9 +113,26 @@ def root_body(chs):
     return "\n".join(out)
 
 
+def lean_playground_url(ch):
+    # The web editor loads self-contained code from the URL fragment (never
+    # hits a server, so no public repo slug is needed). Use `codez` — the
+    # lz-string form the editor's own Share button emits; its plain `code=`
+    # path is unreliable. Percent-encode so `+`/`$` survive in the URL.
+    src = (ROOT / "lean" / folder(ch) / "Challenge.lean").read_text()
+    codez = compress_to_base64(src)
+    return "https://live.lean-lang.org/#codez=" + urllib.parse.quote(codez, safe="")
+
+
 def challenge_body(ch, lang):
     other = [l for l in ch["languages"] if l != lang]
-    lines = [
+    lines = []
+    if lang == "lean":
+        lines += [
+            f"[**Take the challenge**]({lean_playground_url(ch)}) — opens this "
+            f"file in the Lean 4 web playground.",
+            "",
+        ]
+    lines += [
         f"Run locally: `python scripts/check.py {lang} {ch['id']}`",
         "",
     ]
@@ -136,7 +157,8 @@ def scaffold_challenge_readme(ch, lang):
     return (
         f"# {ch['id']:04d} · {ch['title']} · {LEVEL_TITLE[ch['level']]}\n\n"
         f"{ch['summary']}\n\n"
-        f"## Examples\n\n_TODO: add input/output examples._\n\n"
+        f"See `Challenge.{'lean' if lang == 'lean' else 'rs'}` / the crate's "
+        f"`tests/` for the exact tests this challenge must pass.\n\n"
         f"{START}\n{END}\n"
     )
 

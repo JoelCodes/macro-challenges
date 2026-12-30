@@ -1,10 +1,7 @@
 -- Challenge 0003: twice!
 -- Write a macro so that `twice! e` expands to `e + e`.
 
-syntax "twice! " term:max : term
-
-macro_rules
-  | `(twice! $e) => `($e + $e)
+macro "twice! " e:term:max : term => `($e + $e)
 
 /-! ===== Tests: do not edit below this line ===== -/
 

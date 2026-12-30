@@ -34,6 +34,8 @@ name `TSyntax` and `MacroM`.
 </details>
 
 <!-- generated:start -->
+[**Take the challenge**](https://live.lean-lang.org/#codez=LTAEGEAsEMBtYKYDsDmDQAYMEYDMAuUAJwAckBCAKBFAHUiBLAF3QFtoBjIgewH0iArogDOoYd1BMYTUAANSFUAG1QAOnWgAurNAIAbnAHQWogEr6ERYegAK3WA2GRQAOW5NjDbkmphjoDm5WEgZESQZWBFVQcxJuIhlLHitQfyl0bgAzTOQAEwZUSW4Aa2RVSkpchA5YaCIEXmEATyQPAA9eDn8FABUSymbW6DbQJAFWUEnCXv7B9tAGKtbQabI%2B4oGW%2BYAiAGptyZXiNdmt4dBt4AOp46R1zaGR7YAqa6OZjbnz7YB6N9W7qdHhcFOQLhclAcPs8LpoDoQWERWBUaE1uAIiGJ7AImF4kKBIJYEBUfsAwQBeSmU0A9BDCJjCQi5CRIdy6fIyABGCFg3AA7pJII5QA4kOgqdTgD8Kgg2tBgmEAWClNhQAAmUC7UC4UDPTSgcmgACcK0NREysEosvlJDCAAoRk0ji5jABKd5kZWOzXq3X6w0On1Nd0wjX4M0Wkk0AqZbiEVVasOufxSygAYhQRiIuV4rGEKFEBXTHEJHGKt2Vqo1u00UbASXihFMNhcCKFom4JEsxniowQCFyoiYfIkBlgAjpoG8gvQ9M45dTGazObzBYWPjTJeq5dBygTtaAA) — opens this file in the Lean 4 web playground.
+
 Run locally: `python scripts/check.py lean 13`
 
 Paired challenge: [same challenge in Rust](../../rust/0013-medium-rpn/README.md)

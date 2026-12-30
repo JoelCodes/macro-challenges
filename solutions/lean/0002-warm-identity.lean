@@ -1,10 +1,7 @@
 -- Challenge 0002: id!
 -- Write a macro so that `id! e` expands to `e`.
 
-syntax "id! " term:max : term
-
-macro_rules
-  | `(id! $e) => `($e)
+macro "id! " e:term:max : term => `($e)
 
 /-! ===== Tests: do not edit below this line ===== -/
 

@@ -1,9 +1,8 @@
 -- Challenge 0002: id!
 -- Write a macro so that `id! e` expands to `e`.
 
-syntax "id! " term:max : term
-
--- your solution here
+-- Replace `sorry` with the expansion.
+macro "id! " e:term:max : term => sorry
 
 /-! ===== Tests: do not edit below this line ===== -/
 
